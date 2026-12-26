@@ -1,4 +1,4 @@
-# cremaloop-enhanced
+# Slow feeder, fast firmware
 
 [![CremaLoop Slow Feeder Metal](https://cremaloop.com/cdn/shop/files/Metal_8256da54-4a26-4a21-9702-99dea031784c.png?v=1791803124&width=900)](https://cremaloop.com/products/slow-feeder-metal)
 
